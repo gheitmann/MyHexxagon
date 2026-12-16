@@ -1,0 +1,886 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="Default">
+        <ParentGroup />
+        <DisplayName>Default</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Default</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>plugins\Windows\Hexxagon.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{66967048-a8d6-4f75-abb9-f277c0c75784}-MyHexxagon.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\Windows\Hexxagon.dll</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>language\MyHexxagon\strings_de.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{eddbbbc5-007f-441e-a6f6-271529762c2b}-strings_de.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyHexxagon\strings_de.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>language\MyHexxagon\strings_en.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ea5e66d7-2409-41f8-abc1-d449843239b0}-strings_en.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyHexxagon\strings_en.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>language\MyHexxagon\strings_fr.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{411e8150-ee72-4977-8e2a-bdac6ab2153c}-strings_fr.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyHexxagon\strings_fr.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Blue3">
+        <DisplayName>Blue3</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Blue3</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\MyHexxagon.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a54be079-ecaa-4677-9012-5914d95932b2}-MyHexxagon.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\MyHexxagon.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Sounds\HexxDouble.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9bbfa43b-b4e2-4437-9804-fd01bf8d3321}-HexxDouble.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\HexxDouble.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Sounds\HexxMove.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{3cc65ad9-df7b-4505-9bd0-47973115b033}-HexxMove.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\HexxMove.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Sounds\HexxSelect.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{9c7ed26e-703c-4fb0-b733-0a77eb8bca8f}-HexxSelect.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\HexxSelect.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Sounds\HexxZap.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{83a2e1cf-079d-4eb6-89c6-b7435f464c0c}-HexxZap.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Sounds\HexxZap.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\hover_my hexxagon.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{ab34e77f-7cb0-4304-8041-54f1c5e5e904}-hover_my hexxagon.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\hover_my hexxagon.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx01.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5f4be744-8bb8-4508-9ab6-bb2042e9e7c7}-MyHexx01.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx01.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx01F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7ae1e56a-db8a-4ee8-b522-8fee9ce9aa6d}-MyHexx01F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx01F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx02.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{dd94e88e-558d-4df9-a22a-d60956f74528}-MyHexx02.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx02.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx02F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fea68eea-8a14-4309-a604-0266e7d49491}-MyHexx02F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx02F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx03.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4f649697-d466-4dba-a881-fc380d62e4a9}-MyHexx03.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx03.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx03F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cb1af3ee-3f61-4a9a-9e23-93eedf332a62}-MyHexx03F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx03F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx04.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{85b2b040-93e7-4284-b68b-e54ee9c2a109}-MyHexx04.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx04.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx04F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6d6396a0-da73-4854-a39f-7eff71155d14}-MyHexx04F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx04F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx05.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{75385546-0490-4ae4-8ef9-dfc67791f7d5}-MyHexx05.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx05.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx05F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4ea11f68-c232-4810-8d12-055913304f39}-MyHexx05F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx05F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx06.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{cef81c49-e2bc-46db-8824-5c15085bd506}-MyHexx06.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx06.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx06F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{477da2b3-411f-4286-b9df-0fc57ae43382}-MyHexx06F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx06F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx07.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{992d87f1-605e-4e48-8963-e26cde0e94c6}-MyHexx07.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx07.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx07F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{68fa1a56-8e1c-43ac-88ea-5e17ace98186}-MyHexx07F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx07F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx0X.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f753e220-ef55-49ff-b390-81c0f5c0b18f}-MyHexx0X.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx0X.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Blue3wide">
+        <DisplayName>Blue3wide</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Blue3wide</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\MyHexxagon.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{da3bcd25-e700-49a5-9280-1e891ed98aff}-MyHexxagon.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\MyHexxagon.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Sounds\HexxDouble.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{12777ffc-6378-441f-9a47-0fda57b3cdc5}-HexxDouble.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxDouble.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Sounds\HexxMove.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8441dcc5-6243-4037-9e5b-2b74d5c0a71a}-HexxMove.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxMove.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Sounds\HexxSelect.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{fe984e24-b0c7-4010-a38e-050e6b6949df}-HexxSelect.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxSelect.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Sounds\HexxZap.wav</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5dd71e3e-7753-4254-8444-73ece3f43b08}-HexxZap.wav</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxZap.wav</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\hover_my hexxagon.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c19832da-b720-49f1-83b9-c7260d12bad9}-hover_my hexxagon.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\hover_my hexxagon.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx01.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{993aeff2-ee4d-40fe-93ca-4a44202a77e8}-MyHexx01.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx01.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx01F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{f9f58b50-ec93-4de0-974d-cb1bb7dd3d48}-MyHexx01F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx01F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx02.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{039c2cda-c5c8-48de-8215-176715de6893}-MyHexx02.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx02.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx02F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{5d73ed8d-d72e-4de1-9bbe-ab9ee28ccbdd}-MyHexx02F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx02F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx03.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{d7ca5e0d-2145-45bd-a74c-033bfd7ce498}-MyHexx03.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx03.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx03F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a0548133-9918-4487-b2a7-b3e71c119c7e}-MyHexx03F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx03F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx04.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{e142e379-0228-4cce-9c90-afb189f20e20}-MyHexx04.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx04.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx04F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{62380b63-d579-46fd-a3ba-2e4f989188fc}-MyHexx04F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx04F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx05.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6edb3583-0b4e-49b4-8fd4-9ccaea39d859}-MyHexx05.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx05.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx05F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{8d2ba12c-77c0-49bc-9aac-be6b01dc051a}-MyHexx05F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx05F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx06.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a2ba88fe-678b-4acd-82a3-7a71141c92de}-MyHexx06.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx06.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx06F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{6b34628f-a9e8-4d7f-949c-cae430e680a0}-MyHexx06F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx06F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx07.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{27833037-c26b-4c4f-a014-f8f48daad507}-MyHexx07.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx07.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx07F.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{022cd13e-6d16-4381-8f3b-ec06b0d815c4}-MyHexx07F.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx07F.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+              <Param1 />
+              <UpdateOption>OverwriteIfOlder</UpdateOption>
+              <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx0X.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{1da17019-af1d-4c92-8041-7e5cfcd18f87}-MyHexx0X.png</ZipFileName>
+              <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx0X.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="a1d9a2b8-d251-4e86-9e42-cace70ba1c88" Name="Welcome Screen" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="dffd4d95-d4d6-4c64-b806-eb621d79ac66" Name="Install Section" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="76f57636-80ae-4b9a-b380-774fc1fc2efa" Name="Setup Complete" ConditionGroup="">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Show radio buttons">
+              <Value />
+              <ValueType>Bool</ValueType>
+              <Description>Use radiobutton in place of combobox</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items />
+  </Dependencies>
+  <GeneralInfo>
+    <Name>Hexxagon</Name>
+    <Id>05bc7bc3-821e-419e-a58e-2748db2f1b14</Id>
+    <Author>Mark Koenig (kroko)</Author>
+    <HomePage>http://www.team-mediaportal.com</HomePage>
+    <ForumPage>http://forum.team-mediaportal.com/plugins-47/my-hexxagon-52771/</ForumPage>
+    <UpdateUrl />
+    <Version>
+      <Major>0</Major>
+      <Minor>4</Minor>
+      <Build>1</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>Hexxagon is one of the most popular animated board games of strategy, loosely based upon Othello and Attaxx!.
+The original version was written in 1992 by Argo Games.  Finally I updated it for the MP.</ExtensionDescription>
+    <VersionDescription>some small fixes and rework for 1.1.2</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation />
+    <ReleaseDate>2011-02-03T12:51:01.3122523+01:00</ReleaseDate>
+    <Tags />
+    <Location>C:\AAA\MyHexxagon\Release\Hexxagon.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value>..\Source\MyHexxagon\hexxagon.png</Value>
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value />
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>yes</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>plugins\Windows\Hexxagon.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{66967048-a8d6-4f75-abb9-f277c0c75784}-MyHexxagon.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\Windows\Hexxagon.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>language\MyHexxagon\strings_de.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{eddbbbc5-007f-441e-a6f6-271529762c2b}-strings_de.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyHexxagon\strings_de.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>language\MyHexxagon\strings_en.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ea5e66d7-2409-41f8-abc1-d449843239b0}-strings_en.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyHexxagon\strings_en.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>language\MyHexxagon\strings_fr.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{411e8150-ee72-4977-8e2a-bdac6ab2153c}-strings_fr.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyHexxagon\strings_fr.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\MyHexxagon.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a54be079-ecaa-4677-9012-5914d95932b2}-MyHexxagon.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\MyHexxagon.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Sounds\HexxDouble.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9bbfa43b-b4e2-4437-9804-fd01bf8d3321}-HexxDouble.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\HexxDouble.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Sounds\HexxMove.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{3cc65ad9-df7b-4505-9bd0-47973115b033}-HexxMove.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\HexxMove.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Sounds\HexxSelect.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{9c7ed26e-703c-4fb0-b733-0a77eb8bca8f}-HexxSelect.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\HexxSelect.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Sounds\HexxZap.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{83a2e1cf-079d-4eb6-89c6-b7435f464c0c}-HexxZap.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Sounds\HexxZap.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\hover_my hexxagon.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{ab34e77f-7cb0-4304-8041-54f1c5e5e904}-hover_my hexxagon.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\hover_my hexxagon.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx01.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5f4be744-8bb8-4508-9ab6-bb2042e9e7c7}-MyHexx01.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx01.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx01F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{7ae1e56a-db8a-4ee8-b522-8fee9ce9aa6d}-MyHexx01F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx01F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx02.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{dd94e88e-558d-4df9-a22a-d60956f74528}-MyHexx02.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx02.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx02F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fea68eea-8a14-4309-a604-0266e7d49491}-MyHexx02F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx02F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx03.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4f649697-d466-4dba-a881-fc380d62e4a9}-MyHexx03.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx03.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx03F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cb1af3ee-3f61-4a9a-9e23-93eedf332a62}-MyHexx03F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx03F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx04.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{85b2b040-93e7-4284-b68b-e54ee9c2a109}-MyHexx04.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx04.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx04F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6d6396a0-da73-4854-a39f-7eff71155d14}-MyHexx04F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx04F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx05.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{75385546-0490-4ae4-8ef9-dfc67791f7d5}-MyHexx05.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx05.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx05F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{4ea11f68-c232-4810-8d12-055913304f39}-MyHexx05F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx05F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx06.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{cef81c49-e2bc-46db-8824-5c15085bd506}-MyHexx06.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx06.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx06F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{477da2b3-411f-4286-b9df-0fc57ae43382}-MyHexx06F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx06F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx07.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{992d87f1-605e-4e48-8963-e26cde0e94c6}-MyHexx07.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx07.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx07F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{68fa1a56-8e1c-43ac-88ea-5e17ace98186}-MyHexx07F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx07F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3\Media\Hexxagon\MyHexx0X.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f753e220-ef55-49ff-b390-81c0f5c0b18f}-MyHexx0X.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3\Media\Hexxagon\MyHexx0X.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\MyHexxagon.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{da3bcd25-e700-49a5-9280-1e891ed98aff}-MyHexxagon.xml</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\MyHexxagon.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Sounds\HexxDouble.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{12777ffc-6378-441f-9a47-0fda57b3cdc5}-HexxDouble.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxDouble.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Sounds\HexxMove.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8441dcc5-6243-4037-9e5b-2b74d5c0a71a}-HexxMove.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxMove.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Sounds\HexxSelect.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{fe984e24-b0c7-4010-a38e-050e6b6949df}-HexxSelect.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxSelect.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Sounds\HexxZap.wav</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5dd71e3e-7753-4254-8444-73ece3f43b08}-HexxZap.wav</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Sounds\HexxZap.wav</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\hover_my hexxagon.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c19832da-b720-49f1-83b9-c7260d12bad9}-hover_my hexxagon.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\hover_my hexxagon.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx01.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{993aeff2-ee4d-40fe-93ca-4a44202a77e8}-MyHexx01.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx01.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx01F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{f9f58b50-ec93-4de0-974d-cb1bb7dd3d48}-MyHexx01F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx01F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx02.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{039c2cda-c5c8-48de-8215-176715de6893}-MyHexx02.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx02.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx02F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{5d73ed8d-d72e-4de1-9bbe-ab9ee28ccbdd}-MyHexx02F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx02F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx03.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{d7ca5e0d-2145-45bd-a74c-033bfd7ce498}-MyHexx03.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx03.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx03F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a0548133-9918-4487-b2a7-b3e71c119c7e}-MyHexx03F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx03F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx04.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{e142e379-0228-4cce-9c90-afb189f20e20}-MyHexx04.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx04.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx04F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{62380b63-d579-46fd-a3ba-2e4f989188fc}-MyHexx04F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx04F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx05.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6edb3583-0b4e-49b4-8fd4-9ccaea39d859}-MyHexx05.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx05.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx05F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{8d2ba12c-77c0-49bc-9aac-be6b01dc051a}-MyHexx05F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx05F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx06.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a2ba88fe-678b-4acd-82a3-7a71141c92de}-MyHexx06.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx06.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx06F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{6b34628f-a9e8-4d7f-949c-cae430e680a0}-MyHexx06F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx06F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx07.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{27833037-c26b-4c4f-a014-f8f48daad507}-MyHexx07.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx07.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx07F.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{022cd13e-6d16-4381-8f3b-ec06b0d815c4}-MyHexx07F.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx07F.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>skin\Blue3wide\Media\Hexxagon\MyHexx0X.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{1da17019-af1d-4c92-8041-7e5cfcd18f87}-MyHexx0X.png</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide\Media\Hexxagon\MyHexx0X.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\Source\MyHexxagon\hexxagon.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c1dd9ea8-8555-42bf-8cac-63d8ce7d25fa}-hexxagon.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{cccf1d68-9d14-47ac-9a9e-cd98773b3eb8}-</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3</DestinationFilename>
+        <Folder>skin\Blue3</Folder>
+        <Group>Blue3</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{282a7e2b-41b7-437a-8a46-63b1925f9b91}-</ZipFileName>
+        <DestinationFilename>%Skin%\Blue3wide</DestinationFilename>
+        <Folder>skin\Blue3wide</Folder>
+        <Group>Blue3wide</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{c42d404d-de2e-4ce0-9736-f17f416ec22d}-</ZipFileName>
+        <DestinationFilename>%Language%\</DestinationFilename>
+        <Folder>language</Folder>
+        <Group>Default</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+    </FolderGroups>
+    <ProjectFilename>C:\AAA\MyHexxagon\Release\Hexxagon.xmp2</ProjectFilename>
+  </ProjectSettings>
+</PackageClass>
