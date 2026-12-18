@@ -21,10 +21,18 @@ msbuild Source/MyHexxagon/MyHexxagon.csproj /t:Rebuild /p:Configuration=Release 
   /p:MediaPortalInstallPath="C:\Program Files\Team MediaPortal\MediaPortal\"
 ```
 
+## Skins
+
+The package ships skin files for `Blue3`, `Blue3wide`, `Titan` and `DefaultWideHD`.
+`Titan` and `DefaultWideHD` are 1920x1080 layouts for MediaPortal 1.39; the header
+uses `#header.label` mapped to the plugin's `#header_label` property. Each skin
+directory includes the required `Media\Hexxagon` textures and `Sounds` files.
+
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
-* window 1234711 opens with the hexagonal board and controls in the MediaPortal 1.39 test client
-* package passes release preflight and portable client smoke test
+* window 1234711 opens with the hexagonal board and controls in the MediaPortal 1.39
+  Titan skin, and the New Game button receives focus
+* package passes release preflight and portable client smoke test (x86 and x64)
 
 Origin and licence: see `NOTICE.md`.

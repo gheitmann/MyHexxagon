@@ -284,6 +284,7 @@ namespace Hexxagon
 
       base.OnPageLoad();
 
+      _initialFocusDone = false;
     }
 
     protected override void OnPageDestroy(int new_windowId)
@@ -347,6 +348,7 @@ namespace Hexxagon
       UpdateBoard();
 
       UpdateButtonStates();
+      MediaPortal.GUI.Library.Log.Info("MyHexx: new game started (mode={0}, level={1}, round={2})", _currentMode, _currentLevel, round);
     }
 
     private void OnBtnLevel()
@@ -512,8 +514,16 @@ namespace Hexxagon
       _Game.Tick -= new EventHandler(_Game_Tick);
     }
 
+    private bool _initialFocusDone;
+
     private void _Game_Tick(object sender, EventArgs e)
     {
+      if (!_initialFocusDone && GUIWindowManager.ActiveWindow == GetID)
+      {
+        GUIControl.FocusControl(GetID, btnStart.GetID);
+        _initialFocusDone = true;
+      }
+
       if ((ActPly > 0) && (round > 1))
         time++;
       if (round <= 1)
