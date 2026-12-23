@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language name="English" characters="255">
+  <Section name="unmapped">
+    <String id="0" prefix="My ">Hexxagon</String>
+    <String id="1">New Game</String>
+    <String id="2">Player</String>
+    <String id="4">Time</String>
+    <String id="5">Round: </String>
+    <String id="6">GAME OVER</String>
+    <String id="7">Board</String>
+    <String id="8">Undo</String>
+    <String id="9">Sounds</String>
+    <String id="10">Level: </String>
+    <String id="11">easy</String>
+    <String id="12">medium</String>
+    <String id="13">difficult</String>
+    <String id="20">Player vs. </String>
+    <String id="21">Computer</String>
+    <String id="22">Player</String>
+    <String id="31">What's Hexxagon</String>
+    <String id="32">Hexxagon is one of the most popular animated board games of strategy, loosely based upon Othello and Attaxx!. The original version was written in 1992 by Argo Games, and has been updated for the web by Neave (http://www.neave.com/games/). Finally I updated it for the MP.
+
+Game board design by Mikael Söderström.
+
+YOUR AIM: To take over the world! You can choose to play against the computer, or against another human opponent. There are two types of move, a jump or double, indicated hexxagon occupied by an opponent's piece will transform them into yours.
+
+Good luck,
+Mark Koenig (kroko) 2009</String>
+  </Section>
+</Language>
