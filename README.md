@@ -7,8 +7,11 @@ AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/Hexxagon.mpe1` - install it from MediaPortal Configuration via
-*Extensions -> File -> Install package*.
+Ready-made package: `dist/MyHexxagon-0.4.4.0.mpe1` - install it from
+MediaPortal Configuration via *Extensions -> File -> Install package*. The
+package installs only `Plugins\Windows\Hexxagon.dll` and the three language
+files; the `MyHexxagon.xml` layout is maintained by the MediaPortal 1.39 skins
+(Titan, DefaultWideHD and the other maintained skins).
 
 ## Building
 
@@ -23,14 +26,16 @@ msbuild Source/MyHexxagon/MyHexxagon.csproj /t:Rebuild /p:Configuration=Release 
 
 ## Skins
 
-The package ships skin files for `Blue3`, `Blue3wide`, `Titan` and `DefaultWideHD`.
-`Titan` and `DefaultWideHD` are 1920x1080 layouts for MediaPortal 1.39; the header
-uses `#header.label` mapped to the plugin's `#header_label` property. Each skin
-directory includes the required `Media\Hexxagon` textures and `Sounds` files.
+The `MyHexxagon.xml` layouts and their `Media\Hexxagon` textures are owned by
+the maintained MediaPortal 1.39 skins (Titan, DefaultWideHD and the other
+maintained skins). The header uses `#header.label` mapped to the plugin's
+`#header_label` property. The package no longer ships `%Skin%` files.
 
 ## Status
 
 * builds against MediaPortal 1.39 (Release) with 0 errors
+* 0.4.4.0: package cleanup - all `%Skin%` files removed; the package ships only
+  the plugin DLL and language files
 * window 1234711 opens with the hexagonal board and controls in the MediaPortal 1.39
   Titan skin, and the New Game button receives focus
 * package passes release preflight and portable client smoke test (x86 and x64)
