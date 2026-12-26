@@ -41,3 +41,15 @@ maintained skins). The header uses `#header.label` mapped to the plugin's
 * package passes release preflight and portable client smoke test (x86 and x64)
 
 Origin and licence: see `NOTICE.md`.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (MyHexxagon, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![MyHexxagon – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![MyHexxagon – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![MyHexxagon – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![MyHexxagon – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
