@@ -5,7 +5,6 @@
   <allowoverlay>yes</allowoverlay>
   <disabletopbar>yes</disabletopbar>
   <controls>
-    <import>common.time.xml</import>
     <control>
       <description>BackGround</description>
       <type>image</type>
